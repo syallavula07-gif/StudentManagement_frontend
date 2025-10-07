@@ -1,0 +1,19 @@
+<div class="container">
+ <h2>Edit Students</h2>
+ <form (ngSubmit)="updateStudentsdata()">
+ <div>
+ <label>studentid:</label>
+ <input type="text" [(ngModel)]="students.studentid" name="id" required />
+ </div>
+ <div>
+ <label>studentname:</label>
+ <input type="text" [(ngModel)]="students.studentname" name="name" required />
+ </div>
+ <div>
+ <label>location:</label>
+ <input type="text" [(ngModel)]="students.location" name="location" />
+ </div>
+ <button type="submit">Update</button>
+ </form>
+ <p *ngIf="message">{{ message }}</p>
+</div>

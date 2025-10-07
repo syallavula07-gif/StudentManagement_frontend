@@ -1,0 +1,33 @@
+<!-- <div>
+<h2>Students list</h2>
+<ul>
+<li *ngFor="let ss of students">
+{{ss.studentid}} - {{ss.studentname}} - {{ss.location}}
+</li>
+</ul>
+</div> -->
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">Handle</th>
+      <th scope="col">action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ss of students">
+      <th scope="row">1</th>
+      <td>{{ss.studentid}}</td>
+      <td>{{ss.studentname}}</td>
+      <td>{{ss.location}}</td>
+      <td>
+        <button (click)="deleteStudent(ss.studentid)">Delete</button>
+      </td>
+    </tr>
+    
+    
+  </tbody>
+</table>

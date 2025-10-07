@@ -1,0 +1,13 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color:darkslategray;
+    color: gold;
+    text-align: center;
+}
+
+li{
+    text-align: center;
+ color:darkorange;
+ padding: auto;
+ max-width: fit-content;
+}
